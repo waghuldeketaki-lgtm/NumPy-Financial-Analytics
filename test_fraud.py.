@@ -1,0 +1,16 @@
+
+from fraud_detection import FraudDetection
+
+sample_transactions = [
+    {"account_id": 1001, "amount": 500, "type": "Withdrawal"},
+    {"account_id": 1001, "amount": 1000, "type": "Deposit"},
+    {"account_id": 1001, "amount": 25000, "type": "Withdrawal"},
+    {"account_id": 1002, "amount": 700, "type": "Withdrawal"},
+    {"account_id": 1002, "amount": 15000, "type": "Withdrawal"},
+    {"account_id": 1002, "amount": 20000, "type": "Deposit"}
+]
+
+fraud = FraudDetection(sample_transactions)
+
+fraud.analyze_transactions()
+fraud.customer_risk_score()
